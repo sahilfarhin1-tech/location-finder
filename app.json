@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "location-finder-scaffold",
-    "slug": "location-finder-scaffold",
+    "name": "Location Finder",
+    "slug": "location-finder",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
